@@ -11,6 +11,37 @@ export default function Events() {
         </h1>
       </header>
 
+      <section className="container events-section" aria-labelledby="thrift-flyer-title">
+        <article className="event-flyer-feature">
+          <div className="event-flyer-copy">
+            <p className="event-kicker">Community gathering</p>
+            <h2 id="thrift-flyer-title">Community Thrift Swap</h2>
+            <p>
+              A look back at our Community Thrift Swap. Thank you to everyone
+              who shared, stopped by, and helped make it a welcoming day for
+              neighbors.
+            </p>
+            <p className="event-flyer-note">
+              See the event flyer for the original details.
+            </p>
+          </div>
+          <a
+            className="event-flyer-poster"
+            href="/images/THRIFTSWAP.png"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Open the full-size Community Thrift Swap flyer"
+          >
+            <img
+              src="/images/THRIFTSWAP.png"
+              alt="Community Thrift Swap event flyer"
+              loading="eager"
+            />
+            <span>View full-size flyer ↗</span>
+          </a>
+        </article>
+      </section>
+
       <section className="container events-section" aria-labelledby="featured-event-title">
         <article className="event-feature">
           <div className="event-feature-copy">
@@ -22,7 +53,6 @@ export default function Events() {
               Get creative and make your own slime at Art Connect Community Studio.
               All ages are welcome!
             </p>
-
             <div className="event-highlights" aria-label="Event date and time">
               <div className="event-highlight">
                 <span className="event-highlight-label">When</span>
@@ -37,7 +67,6 @@ export default function Events() {
                 <strong>$10 per person</strong>
               </div>
             </div>
-
             <div className="event-info-grid">
               <section className="event-info-block" aria-labelledby="event-location-heading">
                 <h3 id="event-location-heading">Where to find us</h3>
@@ -49,7 +78,6 @@ export default function Events() {
                   Big Stone Gap
                 </p>
               </section>
-
               <section className="event-info-block" aria-labelledby="event-payment-heading">
                 <h3 id="event-payment-heading">Payment</h3>
                 <p>
@@ -59,13 +87,9 @@ export default function Events() {
                 </p>
               </section>
             </div>
-
-            <p className="event-proceeds">
-              All proceeds go to Appalachian Aid.
-            </p>
+            <p className="event-proceeds">All proceeds go to Appalachian Aid.</p>
           </div>
-
-          <aside className="event-flyer" aria-label="Event flyer">
+          <aside className="event-flyer" aria-label="Slime Workshop event flyer">
             <a
               className="event-flyer-link"
               href="/images/slime-workshop.jpeg"
@@ -76,7 +100,7 @@ export default function Events() {
               <img
                 src="/images/slime-workshop.jpeg"
                 alt="Art Connect Slime Workshop flyer with event information"
-                loading="eager"
+                loading="lazy"
               />
               <span className="event-flyer-hint">View full-size flyer ↗</span>
             </a>
