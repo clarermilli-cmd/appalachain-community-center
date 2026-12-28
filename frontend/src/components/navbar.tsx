@@ -25,8 +25,8 @@ export default function Navbar() {
             className="brand-mark"
             src="/images/ICON.JPG"
             alt=""
-            width="42"
-            height="42"
+            width="60"
+            height="60"
           />
           <span className="brand-text">
             <span className="brand-name">Appalachian</span>
