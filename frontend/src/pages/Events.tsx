@@ -6,107 +6,72 @@ export default function Events() {
     <>
       <header className="container events-header">
         <h1 className="site-heading">
-          <span className="site-heading-upper">Events</span>
-          <span className="site-heading-lower">What's coming up</span>
+          <span className="site-heading-upper">Appalachian Aid</span>
+          <span className="site-heading-lower">Events</span>
         </h1>
+        <p className="events-intro">
+          Explore community gatherings, creative workshops, and ways to connect
+          with neighbors.
+        </p>
       </header>
 
-      <section className="container events-section" aria-labelledby="thrift-flyer-title">
-        <article className="event-flyer-feature">
-          <div className="event-flyer-copy">
-            <p className="event-kicker">Community gathering</p>
-            <h2 id="thrift-flyer-title">Community Thrift Swap</h2>
+      <main className="container events-list">
+        <article className="event-card" aria-labelledby="slime-event-title">
+          <div className="event-card-content">
+            <p className="event-kicker">Community workshop</p>
+            <h2 id="slime-event-title">Art Connect Slime Workshop</h2>
             <p>
-              A look back at our Community Thrift Swap. Thank you to everyone
-              who shared, stopped by, and helped make it a welcoming day for
-              neighbors.
+              Get creative and make your own slime at Art Connect Community
+              Studio. All ages are welcome!
             </p>
-            <p className="event-flyer-note">
-              See the event flyer for the original details.
-            </p>
+            <dl className="event-details">
+              <div><dt>Date</dt><dd>Sunday, December 13, 2026</dd></div>
+              <div><dt>Time</dt><dd>2:00 PM – 4:00 PM</dd></div>
+              <div><dt>Cost</dt><dd>$10 per person</dd></div>
+              <div><dt>Location</dt><dd>Art Connect Community Studio, 215 Wood Ave E, Suite B, Big Stone Gap</dd></div>
+              <div><dt>Payment</dt><dd>Venmo @APPALACHIANAID</dd></div>
+            </dl>
+            <p className="event-note">All proceeds go to Appalachian Aid.</p>
           </div>
           <a
-            className="event-flyer-poster"
+            className="event-poster"
+            href="/images/slime-workshop.jpeg"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Open the full-size Art Connect Slime Workshop flyer"
+          >
+            <img src="/images/slime-workshop.jpeg" alt="Art Connect Slime Workshop flyer" loading="lazy" />
+            <span>View full-size flyer ↗</span>
+          </a>
+        </article>
+
+        <article className="event-card" aria-labelledby="thrift-event-title">
+          <div className="event-card-content">
+            <p className="event-kicker">Community gathering</p>
+            <h2 id="thrift-event-title">Community Thrift Swap</h2>
+            <p>
+              Bring neighbors together to share, discover something new, and
+              give pre-loved items another life. Thank you to everyone who
+              helped make this community event special.
+            </p>
+            <dl className="event-details">
+              <div><dt>Date</dt><dd>November 5</dd></div>
+              <div><dt>Time</dt><dd>6:00 PM – 8:00 PM</dd></div>
+              <div><dt>Location</dt><dd>215 Wood Ave E, Suite B, Big Stone Gap</dd></div>
+            </dl>
+          </div>
+          <a
+            className="event-poster"
             href="/images/THRIFTSWAP.png"
             target="_blank"
             rel="noreferrer"
             aria-label="Open the full-size Community Thrift Swap flyer"
           >
-            <img
-              src="/images/THRIFTSWAP.png"
-              alt="Community Thrift Swap event flyer"
-              loading="eager"
-            />
+            <img src="/images/THRIFTSWAP.png" alt="Community Thrift Swap event flyer" loading="lazy" />
             <span>View full-size flyer ↗</span>
           </a>
         </article>
-      </section>
-
-      <section className="container events-section" aria-labelledby="featured-event-title">
-        <article className="event-feature">
-          <div className="event-feature-copy">
-            <p className="event-kicker">Featured event</p>
-            <h2 id="featured-event-title" className="event-feature-title">
-              Art Connect Slime Workshop
-            </h2>
-            <p className="event-intro">
-              Get creative and make your own slime at Art Connect Community Studio.
-              All ages are welcome!
-            </p>
-            <div className="event-highlights" aria-label="Event date and time">
-              <div className="event-highlight">
-                <span className="event-highlight-label">When</span>
-                <strong>Sunday, December 13, 2026</strong>
-              </div>
-              <div className="event-highlight">
-                <span className="event-highlight-label">Time</span>
-                <strong>2:00 PM – 4:00 PM</strong>
-              </div>
-              <div className="event-highlight">
-                <span className="event-highlight-label">Cost</span>
-                <strong>$10 per person</strong>
-              </div>
-            </div>
-            <div className="event-info-grid">
-              <section className="event-info-block" aria-labelledby="event-location-heading">
-                <h3 id="event-location-heading">Where to find us</h3>
-                <p>
-                  <strong>Art Connect Community Studio</strong>
-                  <br />
-                  215 Wood Ave E, Suite B
-                  <br />
-                  Big Stone Gap
-                </p>
-              </section>
-              <section className="event-info-block" aria-labelledby="event-payment-heading">
-                <h3 id="event-payment-heading">Payment</h3>
-                <p>
-                  Venmo
-                  <br />
-                  <strong className="event-venmo">@APPALACHIANAID</strong>
-                </p>
-              </section>
-            </div>
-            <p className="event-proceeds">All proceeds go to Appalachian Aid.</p>
-          </div>
-          <aside className="event-flyer" aria-label="Slime Workshop event flyer">
-            <a
-              className="event-flyer-link"
-              href="/images/slime-workshop.jpeg"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="Open the full-size Art Connect Slime Workshop flyer"
-            >
-              <img
-                src="/images/slime-workshop.jpeg"
-                alt="Art Connect Slime Workshop flyer with event information"
-                loading="lazy"
-              />
-              <span className="event-flyer-hint">View full-size flyer ↗</span>
-            </a>
-          </aside>
-        </article>
-      </section>
+      </main>
 
       <section className="cta">
         <div className="container">
