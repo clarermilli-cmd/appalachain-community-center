@@ -31,6 +31,7 @@ function App() {
 
           {/* Admin: not linked from the public menu. It shows its own sign-in. */}
           <Route path="/admin" element={<AdminEvents />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
 
