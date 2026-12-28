@@ -20,7 +20,7 @@ export default function Navbar() {
   return (
     <nav className="navbar navbar-expand-lg" aria-label="Main">
       <div className="container">
-        <Link className="navbar-brand" to="/" aria-label="Appalachian Community Center, home">
+        <Link className="navbar-brand" to="/" aria-label="Appalachian Aid, home">
           <img
             className="brand-mark"
             src="/images/ICON.JPG"
@@ -29,8 +29,7 @@ export default function Navbar() {
             height="60"
           />
           <span className="brand-text">
-            <span className="brand-name">Appalachian</span>
-            <span className="brand-sub">Community Center</span>
+            <span className="brand-name">Appalachian Aid</span>
           </span>
         </Link>
 
