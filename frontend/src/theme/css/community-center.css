@@ -770,27 +770,26 @@ textarea.form-control { min-height: 9rem; }
    --------------------------------------------------------- */
 
 .footer {
-  padding-block: clamp(2.5rem, 5vw, 4rem);
-  background-color: var(--cc-primary);
-  color: #fff;
+  padding-block: clamp(1.5rem, 3vw, 2.5rem);
+  background-color: var(--cc-cream);
+  color: var(--cc-text);
+  border-top: 1px solid var(--cc-line);
 }
-
-.footer a { color: #fff; }
-.footer a:hover { color: var(--cc-blush); }
-.footer :focus-visible { outline-color: #fff; }
-
+.footer-brand { max-width: 42rem; }
+.footer a { color: var(--cc-primary); }
+.footer a:hover { color: var(--cc-primary-dark); }
+.footer :focus-visible { outline-color: var(--cc-primary); }
 .footer h2, .footer h3, .footer h4, .footer h5, .footer h6 {
   margin-bottom: 0.75rem;
   font-size: 1.1rem;
-  color: #fff;
+  color: var(--cc-primary);
 }
-
 .footer-bottom {
-  margin-top: 2rem;
+  margin-top: 1.25rem;
   padding-top: 1.25rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  border-top: 1px solid var(--cc-line);
   font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--cc-text-muted);
 }
 
 
