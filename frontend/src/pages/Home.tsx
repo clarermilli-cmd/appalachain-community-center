@@ -1,13 +1,21 @@
 export default function Home() {
   return (
-    <section className="page-section page-section--tint">
+    <section className="page-section page-section--past-events">
       <div className="container">
-        <h1 className="section-heading">
-          <span className="section-heading-upper">A look back</span>
-          <span className="section-heading-lower">Past Events</span>
-        </h1>
+        <header className="past-events-welcome">
+          <p className="past-events-kicker">Appalachian Community Center</p>
+          <h1 className="section-heading-lower">Welcome to our community</h1>
+          <p className="past-events-intro">
+            Every gathering is a chance to connect, create, and make our community
+            stronger. Take a look back at some of the moments we have shared, and
+            thank you to everyone who helped make these events special.
+          </p>
+          <div className="past-events-rule" aria-hidden="true" />
+          <p className="past-events-label">A look back at</p>
+          <h2 className="past-events-title">Past Events</h2>
+        </header>
 
-        <section className="mb-5" aria-labelledby="thrift-swap-heading">
+        <section className="past-event" aria-labelledby="thrift-swap-heading">
           <h2 id="thrift-swap-heading">Community Thrift Swap</h2>
           <p className="lead prose">
             Thank you to everyone who joined us for our Community Thrift Swap!
@@ -15,9 +23,6 @@ export default function Home() {
             something new, and give pre-loved items another life.
           </p>
           <div className="gallery" aria-label="Photos from the Community Thrift Swap">
-            <figure className="gallery-item">
-              <img src="/images/THRIFTSWAP.png" alt="Community Thrift Swap event graphic" loading="lazy" />
-            </figure>
             <figure className="gallery-item">
               <img src="/images/THRIFT1.jpeg" alt="Community members at the Thrift Swap" loading="lazy" />
             </figure>
@@ -30,7 +35,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section aria-labelledby="slime-workshop-heading">
+        <section className="past-event" aria-labelledby="slime-workshop-heading">
           <h2 id="slime-workshop-heading">Slime Workshop</h2>
           <p className="lead prose">
             A big thank-you to everyone who joined us for our Slime Workshop!
