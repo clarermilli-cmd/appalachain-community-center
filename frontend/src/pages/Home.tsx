@@ -15,26 +15,6 @@ export default function Home() {
           <h2 className="past-events-title">Past Events</h2>
         </header>
 
-        <section className="past-event" aria-labelledby="thrift-swap-heading">
-          <h2 id="thrift-swap-heading">Community Thrift Swap</h2>
-          <p className="lead prose">
-            Thank you to everyone who joined us for our Community Thrift Swap!
-            It was wonderful bringing neighbors together to share, discover
-            something new, and give pre-loved items another life.
-          </p>
-          <div className="gallery" aria-label="Photos from the Community Thrift Swap">
-            <figure className="gallery-item">
-              <img src="/images/THRIFT1.jpeg" alt="Community members at the Thrift Swap" loading="lazy" />
-            </figure>
-            <figure className="gallery-item">
-              <img src="/images/THRIFT2.jpeg" alt="Items shared at the Community Thrift Swap" loading="lazy" />
-            </figure>
-            <figure className="gallery-item">
-              <img src="/images/THRIFT3.jpeg" alt="Memories from the Community Thrift Swap" loading="lazy" />
-            </figure>
-          </div>
-        </section>
-
         <section className="past-event" aria-labelledby="slime-workshop-heading">
           <h2 id="slime-workshop-heading">Slime Workshop</h2>
           <p className="lead prose">
@@ -52,6 +32,26 @@ export default function Home() {
             </figure>
             <figure className="gallery-item">
               <img src="/images/SLIME3.jpeg" alt="Memories from the community Slime Workshop" loading="lazy" />
+            </figure>
+          </div>
+        </section>
+
+        <section className="past-event" aria-labelledby="thrift-swap-heading">
+          <h2 id="thrift-swap-heading">Community Thrift Swap</h2>
+          <p className="lead prose">
+            Thank you to everyone who joined us for our Community Thrift Swap!
+            It was wonderful bringing neighbors together to share, discover
+            something new, and give pre-loved items another life.
+          </p>
+          <div className="gallery" aria-label="Photos from the Community Thrift Swap">
+            <figure className="gallery-item">
+              <img src="/images/THRIFT1.jpeg" alt="Community members at the Thrift Swap" loading="lazy" />
+            </figure>
+            <figure className="gallery-item">
+              <img src="/images/THRIFT2.jpeg" alt="Items shared at the Community Thrift Swap" loading="lazy" />
+            </figure>
+            <figure className="gallery-item">
+              <img src="/images/THRIFT3.jpeg" alt="Memories from the Community Thrift Swap" loading="lazy" />
             </figure>
           </div>
         </section>
