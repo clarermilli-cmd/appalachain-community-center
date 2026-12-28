@@ -1,169 +1,102 @@
-import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
+import "./About.css";
 
-// TODO: all copy below is placeholder. Replace with the center's real details.
-
-type Pillar = {
-  title: string;
-  text: string;
-  tone: "forest" | "amber" | "blue";
-  icon: ReactNode;
-};
-
-const pillars: Pillar[] = [
+const communityPhotos = [
   {
-    title: "Welcome",
-    text: "Every neighbor has a seat at the table, whatever their age, background or budget.",
-    tone: "forest",
-    icon: (
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" />
-      </svg>
-    ),
+    src: "/images/SLIME1.jpeg",
+    alt: "Neighbors taking part in the Slime Workshop",
   },
   {
-    title: "Learning",
-    text: "Homework help, skills classes and workshops led by people who live here.",
-    tone: "amber",
-    icon: (
-      <svg
-        width="28"
-        height="28"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinejoin="round"
-        aria-hidden="true"
-      >
-        <path d="M12 6c-1.5-1.3-3.5-2-6-2H3v14h3c2.5 0 4.5.7 6 2 1.5-1.3 3.5-2 6-2h3V4h-3c-2.5 0-4.5.7-6 2zM12 6v14" />
-      </svg>
-    ),
+    src: "/images/THRIFT1.jpeg",
+    alt: "Community members at the Community Thrift Swap",
   },
   {
-    title: "Together",
-    text: "Meals, music and game nights that turn neighbors into friends.",
-    tone: "blue",
-    icon: (
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <circle cx="9" cy="8" r="3.5" />
-        <path d="M2 20c0-3.6 3-6 7-6s7 2.4 7 6z" />
-        <circle cx="17.5" cy="9" r="2.5" />
-        <path d="M17 14c3 0 5 1.8 5 4.5V20h-4" />
-      </svg>
-    ),
+    src: "/images/SLIME2.jpeg",
+    alt: "A creative moment from the Slime Workshop",
+  },
+  {
+    src: "/images/THRIFT2.jpeg",
+    alt: "Shared items and community moments at the Thrift Swap",
   },
 ];
 
 export default function About() {
   return (
     <>
-      {/* Page title */}
-      <header className="container">
-        <h1 className="site-heading">
-          <span className="site-heading-upper">About</span>
-          <span className="site-heading-lower">Our community center</span>
-        </h1>
+      <header className="about-welcome">
+        <div className="container">
+          <p className="about-kicker">Appalachian Aid</p>
+          <h1>About our community</h1>
+          <p className="about-intro">
+            A place to connect, create, share, and make community happen.
+          </p>
+        </div>
       </header>
 
-      {/* Intro + key facts */}
-      <section className="container pb-5">
-        <p className="lead prose">
-          Appalachian Community Center is a gathering place for the whole
-          neighborhood. We offer classes, meals, events and a quiet room to
-          get things done, all run by neighbors for neighbors.
-        </p>
-
-        <dl className="facts mt-4">
-          <div>
-            <dt>Who we serve</dt>
-            <dd>All ages</dd>
-          </div>
-          <div>
-            <dt>Programs</dt>
-            <dd>20+ every month</dd>
-          </div>
-          <div>
-            <dt>Cost</dt>
-            <dd>Free or sliding scale</dd>
-          </div>
-          <div>
-            <dt>Open</dt>
-            <dd>Monday to Saturday</dd>
-          </div>
-        </dl>
+      <section className="container about-story">
+        <div className="about-story-copy">
+          <p className="about-kicker">Who we are</p>
+          <h2>Community starts with showing up.</h2>
+          <p>
+            Appalachian Aid is about bringing people together and creating
+            opportunities for neighbors to connect. Through community events
+            and hands-on activities, we make room for people of different ages
+            and backgrounds to learn, share, and enjoy time together.
+          </p>
+          <p>
+            From creative workshops to community swaps, each gathering is a
+            chance to build connections and make our corner of Appalachia a
+            little stronger.
+          </p>
+          <Link to="/events" className="btn btn-primary">
+            See our events
+          </Link>
+        </div>
+        <div className="about-photo-grid" aria-label="Photos from community events">
+          {communityPhotos.map((photo) => (
+            <figure className="about-photo" key={photo.src}>
+              <img src={photo.src} alt={photo.alt} loading="lazy" />
+            </figure>
+          ))}
+        </div>
       </section>
 
-      {/* Our story: swap the placeholder div for an <img className="media-split-img"> */}
-      <section className="page-section pt-0">
+      <section className="about-values">
         <div className="container">
-          <div className="media-split">
-            <div
-              className="media-split-img"
-              role="img"
-              aria-label="Neighbors gathered at the community center"
-              style={{ backgroundColor: "var(--cc-sage)" }}
-            />
-            <div>
-              <h2>How we started</h2>
-              <p>
-                The center began with a handful of neighbors and a borrowed
-                room. They wanted a dependable place for kids to do homework,
-                for older residents to share a meal, and for everyone to meet
-                the people on their own street.
-              </p>
-              <p>
-                Today we still run on that idea. Volunteers lead most of our
-                programs, local businesses help keep the doors open, and the
-                schedule grows with whatever the community asks for.
-              </p>
-            </div>
+          <div className="about-values-heading">
+            <p className="about-kicker">What brings us together</p>
+            <h2>A community built on connection</h2>
+          </div>
+          <div className="about-values-grid">
+            <article className="about-value">
+              <span className="about-value-number">01</span>
+              <h3>Welcome</h3>
+              <p>Creating a friendly space where neighbors feel included and valued.</p>
+            </article>
+            <article className="about-value">
+              <span className="about-value-number">02</span>
+              <h3>Creativity</h3>
+              <p>Making room to try new things, learn together, and have fun.</p>
+            </article>
+            <article className="about-value">
+              <span className="about-value-number">03</span>
+              <h3>Community</h3>
+              <p>Building connections through shared experiences and local events.</p>
+            </article>
           </div>
         </div>
       </section>
 
-      {/* What we stand for */}
-      <section className="page-section page-section--tint">
+      <section className="about-invitation">
         <div className="container">
-          <h2 className="mb-4">What we care about</h2>
-          <div className="pillars">
-            {pillars.map((p) => (
-              <div key={p.title} className={`pillar pillar--${p.tone}`}>
-                <span className="pillar-icon">{p.icon}</span>
-                <h3 className="pillar-title">{p.title}</h3>
-                <p>{p.text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonial */}
-      <section className="page-section">
-        <div className="container">
-          <blockquote className="pull-quote">
-            <p>
-              “This is where my kids found their friends and where I found
-              mine. It feels like an extension of home.”
-            </p>
-            <footer>Add a neighbor's name, Community member</footer>
-          </blockquote>
-        </div>
-      </section>
-
-      {/* Call to action */}
-      <section className="cta">
-        <div className="container">
-          <div className="cta-inner text-center">
-            <h2>Come see for yourself</h2>
-            <p className="mx-auto prose">
-              Drop in during open hours, or tell us what you would like to see
-              here.
-            </p>
-            <Link to="/contact" className="btn btn-primary btn-lg">
-              Get in touch
-            </Link>
-          </div>
+          <h2>Be part of what we're building.</h2>
+          <p>
+            Have an idea for an event, want to get involved, or simply want to
+            say hello? We'd love to hear from you.
+          </p>
+          <Link to="/contact" className="btn btn-primary btn-lg">
+            Get in touch
+          </Link>
         </div>
       </section>
     </>
