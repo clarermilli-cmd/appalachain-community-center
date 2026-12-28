@@ -26,6 +26,10 @@
    --------------------------------------------------------- */
 
 :root {
+  --cc-blue: #315F83;
+  --cc-blue-dark: #244965;
+  --cc-blue-soft: #E7F0F6;
+  --cc-blue-line: #C8DCE9;
   /* Palette: red scheme. Change the colors here and the whole site follows. */
   --cc-primary: #9E2A2B;
   --cc-primary-dark: #7B1E20;
@@ -766,27 +770,26 @@ textarea.form-control { min-height: 9rem; }
    --------------------------------------------------------- */
 
 .footer {
-  padding-block: clamp(2.5rem, 5vw, 4rem);
-  background-color: var(--cc-primary);
-  color: #fff;
+  padding-block: clamp(1.5rem, 3vw, 2.5rem);
+  background-color: var(--cc-cream);
+  color: var(--cc-text);
+  border-top: 1px solid var(--cc-line);
 }
-
-.footer a { color: #fff; }
-.footer a:hover { color: var(--cc-blush); }
-.footer :focus-visible { outline-color: #fff; }
-
+.footer-brand { max-width: 42rem; }
+.footer a { color: var(--cc-primary); }
+.footer a:hover { color: var(--cc-primary-dark); }
+.footer :focus-visible { outline-color: var(--cc-primary); }
 .footer h2, .footer h3, .footer h4, .footer h5, .footer h6 {
   margin-bottom: 0.75rem;
   font-size: 1.1rem;
-  color: #fff;
+  color: var(--cc-primary);
 }
-
 .footer-bottom {
-  margin-top: 2rem;
+  margin-top: 1.25rem;
   padding-top: 1.25rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  border-top: 1px solid var(--cc-line);
   font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--cc-text-muted);
 }
 
 
@@ -902,4 +905,140 @@ textarea.form-control { min-height: 9rem; }
 @media (max-width: 575.98px) {
   .admin-event { flex-wrap: wrap; }
   .admin-event-actions { width: 100%; }
+}
+/* Past-events welcome and blue accents */
+.page-section--past-events {
+  background: linear-gradient(180deg, var(--cc-blue-soft) 0, #fff 24rem, #fff 100%);
+}
+.past-events-welcome {
+  max-width: 54rem;
+  margin: 0 auto clamp(2.5rem, 5vw, 4rem);
+  text-align: center;
+}
+.past-events-kicker, .past-events-label {
+  margin-bottom: 0.45rem;
+  color: var(--cc-blue);
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.past-events-welcome .section-heading-lower {
+  color: var(--cc-blue-dark);
+  font-size: clamp(2.25rem, 1.6rem + 3vw, 3.7rem);
+}
+.past-events-intro {
+  max-width: 48rem;
+  margin: 1rem auto 1.5rem;
+  color: var(--cc-text-muted);
+  font-size: clamp(1.05rem, 1rem + 0.35vw, 1.2rem);
+}
+.past-events-rule {
+  width: 5rem;
+  height: 4px;
+  margin: 1.5rem auto;
+  background: var(--cc-blue);
+  border-radius: 99px;
+}
+.past-events-title {
+  margin: 0;
+  color: var(--cc-primary);
+  font-size: clamp(1.8rem, 1.4rem + 1.5vw, 2.5rem);
+}
+.past-event {
+  margin-top: 2.5rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background: #fff;
+  border: 1px solid var(--cc-blue-line);
+  border-top: 5px solid var(--cc-blue);
+  border-radius: var(--cc-radius-lg);
+  box-shadow: var(--cc-shadow);
+}
+.past-event h2 { color: var(--cc-blue-dark); }
+.past-event .gallery-item { background: var(--cc-blue-soft); }
+.event-flyer-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(15rem, 0.55fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  background: var(--cc-blue-soft);
+  border: 1px solid var(--cc-blue-line);
+  border-radius: var(--cc-radius-lg);
+}
+.event-flyer-copy h2 { color: var(--cc-blue-dark); }
+.event-flyer-copy p { max-width: 45ch; }
+.event-flyer-note { color: var(--cc-text-muted); font-weight: 700; }
+.event-flyer-poster {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.75rem;
+  color: var(--cc-blue-dark);
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid var(--cc-blue-line);
+  border-radius: var(--cc-radius);
+}
+.event-flyer-poster img {
+  display: block;
+  width: 100%;
+  max-height: 34rem;
+  object-fit: contain;
+}
+.event-flyer-poster span { text-decoration: underline; text-underline-offset: 0.2em; }
+.event-flyer-poster:hover { color: var(--cc-primary); }
+.event-feature { border-top: 5px solid var(--cc-blue); }
+.event-kicker { color: var(--cc-blue); }
+.event-highlight { background: var(--cc-blue-soft); }
+.event-proceeds { border-left-color: var(--cc-blue); }
+@media (max-width: 767.98px) {
+  .event-flyer-feature { grid-template-columns: minmax(0, 1fr); }
+  .event-flyer-poster { max-width: 30rem; margin-inline: auto; }
+  .brand-mark { width: 52px; height: 52px; }
+}
+
+/* Center the identity in the navigation bar */
+.navbar .container { position: relative; }
+.navbar .navbar-brand {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0;
+  white-space: nowrap;
+}
+.brand-mark {
+  display: block;
+  flex: none;
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+  padding: 0.2rem;
+  background: var(--cc-blue-soft);
+  border: 2px solid var(--cc-blue-line);
+  border-radius: 1rem;
+}
+.brand-name {
+  color: var(--cc-blue-dark);
+  font-size: clamp(1.15rem, 1rem + 0.65vw, 1.55rem);
+  line-height: 1;
+}
+.navbar .navbar-collapse { flex-grow: 0; margin-left: auto; }
+@media (max-width: 991.98px) {
+  .navbar .navbar-brand { gap: 0.5rem; }
+  .brand-mark { width: 50px; height: 50px; }
+  .brand-name { font-size: 1.05rem; }
+}
+@media (max-width: 380px) {
+  .navbar .navbar-brand { left: 0.75rem; transform: translateY(-50%); }
+  .brand-mark { width: 42px; height: 42px; }
+  .brand-name { font-size: 0.95rem; }
 }
