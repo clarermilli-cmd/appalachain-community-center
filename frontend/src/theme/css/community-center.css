@@ -1001,3 +1001,45 @@ textarea.form-control { min-height: 9rem; }
   .event-flyer-poster { max-width: 30rem; margin-inline: auto; }
   .brand-mark { width: 52px; height: 52px; }
 }
+
+/* Center the identity in the navigation bar */
+.navbar .container { position: relative; }
+.navbar .navbar-brand {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0;
+  white-space: nowrap;
+}
+.brand-mark {
+  display: block;
+  flex: none;
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+  padding: 0.2rem;
+  background: var(--cc-blue-soft);
+  border: 2px solid var(--cc-blue-line);
+  border-radius: 1rem;
+}
+.brand-name {
+  color: var(--cc-blue-dark);
+  font-size: clamp(1.15rem, 1rem + 0.65vw, 1.55rem);
+  line-height: 1;
+}
+.navbar .navbar-collapse { flex-grow: 0; margin-left: auto; }
+@media (max-width: 991.98px) {
+  .navbar .navbar-brand { gap: 0.5rem; }
+  .brand-mark { width: 50px; height: 50px; }
+  .brand-name { font-size: 1.05rem; }
+}
+@media (max-width: 380px) {
+  .navbar .navbar-brand { left: 0.75rem; transform: translateY(-50%); }
+  .brand-mark { width: 42px; height: 42px; }
+  .brand-name { font-size: 0.95rem; }
+}
