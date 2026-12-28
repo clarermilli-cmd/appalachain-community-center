@@ -57,6 +57,49 @@ export default function Home() {
 
       <section className="page-section page-section--tint">
         <div className="container">
+          <h2 className="section-heading">
+            <span className="section-heading-upper">A look back</span>
+            <span className="section-heading-lower">Recent events</span>
+          </h2>
+
+          <div className="mb-4">
+            <h3>Thank You for Making It Slime-tastic!</h3>
+            <p className="lead prose">
+              A big thank-you to everyone who joined us for our Slime Workshop!
+              We loved seeing everyone get creative, have fun, and spend time
+              together. Your support helps us keep bringing our community
+              together. We can’t wait to see you at our next event!
+            </p>
+          </div>
+
+          <div className="gallery" aria-label="Photos from our recent Slime Workshop">
+            <figure className="gallery-item">
+              <img
+                src="/images/SLIME1.jpeg"
+                alt="Community members enjoying the Slime Workshop"
+                loading="lazy"
+              />
+            </figure>
+            <figure className="gallery-item">
+              <img
+                src="/images/SLIME2.jpeg"
+                alt="Creative slime activity at the community workshop"
+                loading="lazy"
+              />
+            </figure>
+            <figure className="gallery-item">
+              <img
+                src="/images/SLIME3.jpeg"
+                alt="Memories from the community Slime Workshop"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section className="page-section page-section--tint">
+        <div className="container">
           <h2 className="mb-4">Find your place</h2>
 
           <div className="tile-grid">
